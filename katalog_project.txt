@@ -1,0 +1,50 @@
+1. Vivo x300 Ultra, 130000, 2
+2. Vivo x200 Ulta, 70000, 9
+3. Vivo x300, 110000, 8
+4. Samsung S25, 40000, 4
+5. Samsung S25 Ulta, 70000, 2
+6. Samsung S26, 110000, 7
+7. Samsung S26 Ulta, 150000, 9
+8. Poco F7 Ultra, 50000, 3
+9. iPhone 17 Pro Max, 140000, 15
+10. iPhone 17 Pro, 120000, 13
+11. Xiaomi 16 Pro, 110000, 5
+12. Google Pixel 11 Pro, 100000, 5
+13. Honor Magic7 Pro, 135000, 2
+14. OnePlus 13T, 60000, 1
+15. Nothing Phone 4, 56000, 3
+16. Realme GT 8, 75000, 4
+17. Vivo x210 Pro, 120000, 1
+18. Asus Zenfone 12, 65000, 3
+19. Xiaomi 16, 75000, 9
+20. Huawei Mate 80 Pro+, 150000, 2
+21. Sony Xperia Pro 2, 170000, 3
+22. Oppo Find X9 Pro, 115000, 4
+23. Tecno Phantom X3 Ultra, 38000, 6
+24. Honor Magic V Flip 2, 100000, 3
+25. Motorola Razr Edge 50, 105000, 3
+26. Red Magic 12S Pro, 76000, 5
+27. Lenovo Legion Phone 4, 80000, 4
+28. ROG Phone 10, 125000, 9
+29. Poco F7 Ultra, 30000, 7
+30. Samsung A58 5G, 30000, 4
+31. Infinix GT 30 Pro, 26000, 3
+32. Redmi Note 16, 14000, 9
+33. Tecno Spark 30 Pro, 10000, 8
+34. Nokia C66 5G, 13000, 5
+35. Samsung S24 Ulta, 50000, 5
+36. iPhone 15 Pro Max, 60000, 7
+37. Xiaomi 14 Ultra, 50000, 4
+38. Google Pixel 9 Pro, 40000, 5
+39. iPhone 15 Pro, 55000, 6
+40. Poco F6 Pro, 25000, 2
+41. Realme GT 5 Pro, 30000, 4
+42. Vivo x100 Pro, 30000, 5
+43. Samsung S24, 30000,  5
+44. iPhone 16, 45000, 7
+45. iPhone 16 Pro, 60000, 4
+46. iPhone 16 Pro Max, 67000, 9
+47. iPhone 17, 70000, 12
+48. iPhone 17e, 50000, 9
+49. iPhone 16e, 40000, 4
+50. iPhone 15, 40000, 0
